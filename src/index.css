@@ -12,3 +12,7 @@
   --font-bebas: "Bebas Neue", sans-serif;
   --font-sixcaps: "Six Caps", sans-serif;
 }
+
+html {
+  scroll-behavior: smooth;
+}
