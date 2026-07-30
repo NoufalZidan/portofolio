@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Six+Caps&display=swap");
+
+@theme {
+  --color-brutalLight: #eee6e2;
+  --color-softLight: #d6cfcb;
+  --color-brutalDark: #0a0a0a;
+  --color-brutalPink: #ff69b4;
+  --color-brutalTosca: #48d1cc;
+  --color-brutalYellow: #ffd700;
+
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-sixcaps: "Six Caps", sans-serif;
+}
